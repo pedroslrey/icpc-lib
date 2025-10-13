@@ -1,0 +1,20 @@
+\subsection{Lazy segment tree}
+
+Range update, range query segment tree. Can be used with types \texttt{T} and \texttt{L}, the nodes and the lazy values, respectively. The following methods/constructors should be defined:
+
+\begin{itemize}
+	\item \texttt{T::T()} constructs the neutral element for addition on type \texttt{T};
+	\item \texttt{T T::operator+(const T \&other)} joins two nodes;
+	\item \texttt{T T::apply(const L \&lz)} applies the lazy value;
+	\item \texttt{L::L()} constructs the neutral element for lazy values;
+	\item \texttt{L::propagate(L \&left, L \&right)} propagates the lazy values to both children.
+\end{itemize}
+
+It must hold that the addition operator for \texttt{T} is associative.
+
+\begin{itemize}
+	\item[$\mathcal{O}(n)$] \texttt{segtree\_lz(int n)} constructs a segment tree with $n$ elements, where every leaf has value \texttt{T()};
+	\item[$\mathcal{O}(n)$] \texttt{segtree\_lz(const vector<T> \&v)} constructs a segment tree with the values of \texttt{v};
+	\item[$\mathcal{O}(\log n)$] \texttt{void update(int p, int q, L delta)} applies the lazy value \texttt{delta} for every $p \leqslant i < q$; 
+	\item[$\mathcal{O}(\log n)$] \texttt{T query(int p, int q)} returns the sum of elements in the interval $[p: q)$.
+\end{itemize}

@@ -1,15 +1,12 @@
-struct node {
-
-	node operator+(const node &other) { }
-};
-
 template<typename T = lli>
 class segtree {
 	vector<T> seg; int n;
 
 	inline int division(int l, int r) {
 		int sz = r - l; int k = __lg(sz);
-		return (sz & (1 << (k - 1))) ? l + (1 << k) : r - (1 << (k - 1));
+		return (sz & (1 << (k - 1))) 
+		    ? l + (1 << k)
+			: r - (1 << (k - 1));
 	}
 
 	void build(int pos, int l, int r, const vector<T> &v) {
@@ -38,7 +35,7 @@ class segtree {
 		else update(2*pos + 2, m, r, idx, delta);
 
 		seg[pos] = seg[2*pos + 1] + seg[2*pos + 2];  
-	};
+	}
 
 	T query(int pos, int l, int r, int p, int q) {
 		if (p <= l && r <= q) return seg[pos];
@@ -46,7 +43,8 @@ class segtree {
 
 		int m = division(l, r);
 
-		return query(2*pos + 1, l, m, p, q) + query(2*pos + 2, m, r, p, q);
+		return query(2*pos + 1, l, m, p, q)
+			 + query(2*pos + 2, m, r, p, q);
 	}
 
 public:

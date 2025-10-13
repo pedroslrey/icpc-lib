@@ -1,8 +1,17 @@
-Simple point update, range query segment tree. Only requires minimal memory usage ($2n - 1$ memory). Can be used with any type \texttt{T} such that  \texttt{T operator+(T, T)} is defined, and \texttt{T()} is a neutral element. It must hold that the addition operator is associative.
+\subsection{Segment tree}
+
+Simple point update, range query segment tree. Only requires minimal memory usage ($2n - 1$ memory). The following methods/constructors should be defined:
 
 \begin{itemize}
-	\item[$\mathcal{O}(n)] \texttt{segtree(int n)} constructs a segment tree with $n$ elements, where every leaf has value \texttt{T()};
-	\item[$\mathcal{O}(n)] \texttt{segtree(const vector<T> &v)} constructs a segment tree with the values of \texttt{v};
-	\item[$\mathcal{O}(\log n)] \texttt{void update(int idx, T delta)} increases the value in position \texttt{idx} in \texttt{delta}; 
-	\item[$\mathcal{O}(\log n)] \textt{T query(int p, int q)} returns the sum of elements in the interval $[p: q)$.
+	\item \texttt{T::T()} constructs the neutral element for addition on type \texttt{T};
+	\item \texttt{T T::operator+(const T \&other)} joins two nodes;
+\end{itemize}
+
+It must hold that the addition operator is associative.
+
+\begin{itemize}
+	\item[$\mathcal{O}(n)$] \texttt{segtree(int n)} constructs a segment tree with $n$ elements, where every leaf has value \texttt{T()};
+	\item[$\mathcal{O}(n)$] \texttt{segtree(const vector<T> \&v)} constructs a segment tree with the values of \texttt{v};
+	\item[$\mathcal{O}(\log n$)] \texttt{void update(int idx, T delta)} increases the value in position \texttt{idx} in \texttt{delta}; 
+	\item[$\mathcal{O}(\log n)$] \texttt{T query(int p, int q)} returns the sum of elements in the interval $[p: q)$.
 \end{itemize}
