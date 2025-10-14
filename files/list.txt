@@ -3,4 +3,5 @@ Data-structures 3
 sample_node
 seg_tree
 seg_tree_lazy
-Graphs 0
+Graphs 1
+kuhn

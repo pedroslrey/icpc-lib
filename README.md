@@ -16,4 +16,4 @@ First, compile `main.cpp` using:
 
 **Internal Files**
 
-All the code is contained inside the `/files/` directory, and all the files added to the final printed version are listed in `/files/list.txt`. Aditional text is contained in '/files/preface.tex'.
+All the code is contained inside the `/files/` directory, and all the files added to the final printed version are listed in `/files/list.txt`. Aditional text is contained in `/files/preface.tex`.
