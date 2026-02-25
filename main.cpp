@@ -66,6 +66,14 @@ void generate_tex(const content_map &contents) {
 	fout << "\\end{document}";
 }
 
+void print_contents(const content_map &contents) {
+	for (auto [sec, vec]: contents) if (!vec.empty()) {
+		cout << "=> " << sec << "\n";
+		for (int i = 0; i < vec.size(); ++i)
+			cout << vec[i] << (i == vec.size() - 1 ? "\n" : ", ");
+	}
+}
+
 void error(const string &msg) { cerr << "ERROR: " << msg << endl; exit(1); }
 
 int main(int argc, char *argv[]) {
@@ -115,6 +123,7 @@ int main(int argc, char *argv[]) {
 		generate_tex(contents);
 		system("pdflatex ./files/tex-files/output.tex");
 	}
+	else if (strcmp(argv[1], "-s") == 0) print_contents(contents);
 	else print_help();
 
 	write_contents(contents);
