@@ -48,6 +48,24 @@ void write_contents(const content_map &contents) {
 	}
 }
 
+void generate_tex(const content_map &contents) {
+	ofstream fout("./files/tex-files/output.tex");
+
+	fout << "\\documentclass[twocolumn]{book}\n";
+	fout << "\\input{./files/tex-files/preamble.tex}\n";
+	fout << "\\begin{document}\n";
+	fout << "\\input{./files/tex-files/preface.tex}\n";
+
+	for (auto [dir, xs]: contents) {
+		fout << "\\input{./files/" << dir << "/intro.tex}\n";
+		for (string file: xs) {
+			fout << "\\input{./files/" << dir << "/" << file << ".tex}\n";
+			fout << "\\lstinputlisting[language=C++]{" << "./files/" << dir << "/" << file << ".cpp}\n";
+		}
+	}
+	fout << "\\end{document}";
+}
+
 void error(const string &msg) { cerr << "ERROR: " << msg << endl; exit(1); }
 
 int main(int argc, char *argv[]) {
@@ -62,12 +80,16 @@ int main(int argc, char *argv[]) {
 		contents[argv[2]] = {};
 
 		char buffer[100];
-		sprintf(buffer, "mkdir ./files/%s", argv[2]);
+		sprintf(buffer, "mkdir ./files/%s && touch ./files/%s/intro.tex", argv[2], argv[2]);
 		system(buffer);
 	}
 	else if (strcmp(argv[1], "-R") == 0) {
 		if (argc == 2)  error("missing section name");
 		contents.erase(argv[2]);
+
+		char buffer[100];
+		sprintf(buffer, "rmdir ./files/%s", argv[2]);
+		system(buffer);
 	}
 	else if (strcmp(argv[1], "-a") == 0) {
 		if (argc <= 3) error("not enough arguments");
@@ -88,6 +110,10 @@ int main(int argc, char *argv[]) {
 		if (it == contents[argv[2]].end()) error("inexistent file");
 
 		contents[argv[2]].erase(it);
+	}
+	else if (strcmp(argv[1], "-g") == 0) {
+		generate_tex(contents);
+		system("pdflatex ./files/tex-files/output.tex");
 	}
 	else print_help();
 

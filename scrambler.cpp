@@ -20,6 +20,15 @@ int main() {
 
 		line.push_back(' ');
 
+		if (find(line.begin(), line.end(), '\"') != line.end()) {
+			string code;
+			for (int i = 0; i < 70; ++i)
+				code.push_back(rand()%26 + 'a');
+
+			lines.emplace_back(line, code);
+			continue;
+		}
+
 		string cur;
 		for (char c: line) 
 			if ((c == ' ' || c == '\t') && !cur.empty()) {
