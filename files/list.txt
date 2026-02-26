@@ -1,6 +1,7 @@
 2
-Data-structures 2
+Data-structures 3
 seg_tree_division
 seg_tree_sparse
+seg_tree_persistent
 Graphs 1
 kuhn

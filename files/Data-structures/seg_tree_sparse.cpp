@@ -15,7 +15,7 @@ class sparse_seg {
 	node *update(node *cur, lli ini, lli fim, lli idx, T x) {
 		if (!cur) cur = new node();
 		if (ini == fim - 1) {
-			cur->val = cur->val + x;
+			cur->val = x;
 			return cur;
 		}
 

@@ -1,6 +1,6 @@
 \subsection{Sparse segment tree}
 
-Simple sparse point update, range query segment tree. The following methods/constructors should be defined:
+Point update, range query sparse segment tree. The following methods/constructors should be defined:
 
 \begin{itemize}
 	\item \texttt{T::T()} constructs the neutral element for addition on type \texttt{T};
@@ -10,7 +10,7 @@ Simple sparse point update, range query segment tree. The following methods/cons
 It must hold that the addition operator is associative.
 
 \begin{itemize}
-	\item[$\mathcal{O}(n)$] \texttt{segtree(int n)} constructs a segment tree with $n$ elements, where every leaf has value \texttt{T()};
-	\item[$\mathcal{O}(\log n$)] \texttt{void update(int idx, T delta)} increases the value in position \texttt{idx} in \texttt{delta}; 
-	\item[$\mathcal{O}(\log n)$] \texttt{T query(int p, int q)} returns the sum of elements in the interval $[p: q)$.
+	\item[$\mathcal{O}(1)$] \texttt{segtree(lli n)} constructs a segment tree with $n$ elements, where every leaf has value \texttt{T()};
+	\item[$\mathcal{O}(\log n$)] \texttt{void update(lli idx, T x)} sets the value in position \texttt{idx} to \texttt{x}; 
+	\item[$\mathcal{O}(\log n)$] \texttt{T query(lli l, lli r)} returns the sum of elements in the interval $[l: r)$.
 \end{itemize}
