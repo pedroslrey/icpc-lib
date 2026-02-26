@@ -1,7 +1,6 @@
 2
-Data-structures 3
-sample_node
-seg_tree
-seg_tree_lazy
+Data-structures 2
+seg_tree_division
+seg_tree_sparse
 Graphs 1
 kuhn
