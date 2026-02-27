@@ -55,14 +55,14 @@ public:
 			delete[] pt;
 	}
 
-	int update(int idx, T x, int s) {
+	int update(lli idx, T x, int s) {
 		saves.push_back(update(saves[s], 0, n, idx, x));
 		return saves.size() - 1;
 	}
-	int update(int idx, T x) { return update(idx, x, saves.size() - 1); }
+	int update(lli idx, T x) { return update(idx, x, saves.size() - 1); }
 
-	T query(int l, int r, int s) {
+	T query(lli l, lli r, int s) {
 		return query(saves[s], 0, n, l, r);
 	}
-	T query(int l, int r) { return query(l, r, saves.size() - 1); }
+	T query(lli l, lli r) { return query(l, r, saves.size() - 1); }
 };

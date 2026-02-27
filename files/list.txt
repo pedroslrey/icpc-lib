@@ -1,7 +1,9 @@
-2
+3
 Data-structures 3
 seg_tree_division
 seg_tree_sparse
 seg_tree_persistent
 Graphs 1
 kuhn
+Miscellaneous 1
+library_checker_hash

@@ -48,7 +48,22 @@ void write_contents(const content_map &contents) {
 	}
 }
 
+void process_files(const content_map &contents) {
+	for (auto [dir, xs]: contents) {
+		for (string file: xs) {
+			cerr << "Generating " << dir << "/" << file << "...\n";
+			char buffer[300];
+			sprintf(buffer, "mkdir -p ./files/processed/%s/", dir.c_str());
+			system(buffer);
+
+			sprintf(buffer, "bash hash_script_latex.sh ./files/%s/%s.cpp > ./files/processed/%s/%s.cpp", dir.c_str(), file.c_str(), dir.c_str(), file.c_str());
+			system(buffer);
+		}
+	}
+}
+
 void generate_tex(const content_map &contents) {
+	process_files(contents);
 	ofstream fout("./files/tex-files/output.tex");
 
 	fout << "\\documentclass[twocolumn]{book}\n";
@@ -60,7 +75,7 @@ void generate_tex(const content_map &contents) {
 		fout << "\\input{./files/" << dir << "/intro.tex}\n";
 		for (string file: xs) {
 			fout << "\\input{./files/" << dir << "/" << file << ".tex}\n";
-			fout << "\\lstinputlisting[language=C++]{" << "./files/" << dir << "/" << file << ".cpp}\n";
+			fout << "\\input{" << "./files/processed/" << dir << "/" << file << ".cpp}\n";
 		}
 	}
 	fout << "\\end{document}";

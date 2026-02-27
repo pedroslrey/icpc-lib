@@ -15,7 +15,7 @@
     backgroundcolor=\color{backcolour},   
     commentstyle=\color{codegreen},
     keywordstyle=\color{blue},
-    numberstyle=\tiny\color{codegray},
+    numberstyle=\color{black},
     stringstyle=\color{codepurple},
     %basicstyle=\ttfamily\footnotesize,
     basicstyle=\fontfamily{newtxtt}\footnotesize,
@@ -27,9 +27,13 @@
     numbersep=5pt,                  
     showspaces=false,                
     showstringspaces=false,
-    showtabs=false,                  
-    tabsize=2
+    showtabs=false,
+    xleftmargin=30pt,
+    tabsize=2,
+    escapeinside={(*}{*)}
 }
+
+\newcommand{\hash}[1]{\llap{\texttt{\color{purple}#1}\hspace{17pt}}}
 
 \lstset{style=mystyle}
 \setlength{\columnsep}{35pt}
