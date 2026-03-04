@@ -2,19 +2,18 @@ template <typename T>
 class persistent_seg {
 	struct node {
 		T val; node *lft, *rgt;
-
 		node () : val (T()), lft (nullptr), rgt (nullptr) { }
 	};
 
 	vector<node *> saves; lli n;
-	node *memory; int sz, lst;
+	node *memory; int sz, nxt;
 	vector<node *> blocks;
 
 	node *allocate() {
 		if (sz == 0) {
-			lst <<= 1;
-			blocks.push_back(memory = new node[lst]);
-			sz = lst;
+			blocks.push_back(memory = new node[nxt]);
+			sz = nxt;
+			nxt <<= 1;
 		}
 		--sz;
 		return memory++;
@@ -47,7 +46,7 @@ class persistent_seg {
 	}
 
 public:
-	persistent_seg(lli n) : n (n), sz (0), lst (10) {
+	persistent_seg(lli n, int reserve = 20) : n (n), sz (0), nxt (reserve) {
 		saves.push_back(allocate());
 	}
 	~persistent_seg() {

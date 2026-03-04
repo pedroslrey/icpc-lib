@@ -1,9 +1,14 @@
-3
+5
 Data-structures 3
 seg_tree_division
 seg_tree_sparse
 seg_tree_persistent
-Graphs 1
+Geometry 0
+Graphs 2
 kuhn
-Miscellaneous 1
+kosaraju
+Math 1
+modint
+Miscellaneous 2
 library_checker_hash
+template

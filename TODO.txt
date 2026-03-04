@@ -1,0 +1,17 @@
+math
+data structures
+-> neg index set
+-> treap
+-> leftist heap (?)
+-> splay tree
+
+geometry
+-> basic
+-> convex hull
+-> point in polygon
+-> shoelace
+
+graphs
+-> 2sat
+-> flow
+-> hungarian

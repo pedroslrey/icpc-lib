@@ -10,8 +10,8 @@ Point update, range query persistent segment tree. The following methods/constru
 It must hold that the addition operator is associative.
 
 \begin{itemize}
-	\item[$\mathcal{O}(1)$] \texttt{segtree(lli n)} constructs a segment tree with $n$ elements, where every leaf has value \texttt{T()}. The initial state is always $0$;
+	\item[$\mathcal{O}(1)$] \texttt{persistent\_seg(lli n, int reserve = 20)} constructs a segment tree with \texttt{n} elements, where every leaf has value \texttt{T()}. There are initially \texttt{reserve} allocatated positions. The initial state is always $0$;
 	\item[$\mathcal{O}(\log n$)] \texttt{int update(lli idx, T x, int s)} sets the value in position \texttt{idx} on state \texttt{s} to \texttt{x}, returns the new state; 
-	\item[$\mathcal{O}(\log n)$] \texttt{T query(lli l, lli r, int s)} returns the sum of elements in the interval $[l: r)$ in state \texttt{s}.
+	\item[$\mathcal{O}(\log n)$] \texttt{T query(lli l, lli r, int s)} returns the sum of elements in the interval \texttt{[l: r)} in state \texttt{s}.
 \end{itemize}
 If \texttt{s} is not given in either \texttt{update} or \texttt{query}, it defaults to the last state.
