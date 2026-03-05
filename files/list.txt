@@ -3,7 +3,9 @@ Data-structures 3
 seg_tree_division
 seg_tree_sparse
 seg_tree_persistent
-Geometry 0
+Geometry 2
+point
+convex_hull
 Graphs 2
 kuhn
 kosaraju

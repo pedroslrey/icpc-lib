@@ -26,10 +26,9 @@ pair<int, vector<int>> kosaraju(const graph &G) {
 			dfs_color(v, c);
 	};
 
-	reverse(order.begin(), order.end());
 	int cnt = 0;
-	for (int u: order) if (color[u] == -1)
-		dfs_color(u, cnt++);
+	for (auto it = order.rbegin(); it != order.rend(); ++it) if (color[*it] == -1)
+		dfs_color(*it, cnt++);
 
-	return {cnt, color};
+	return {cnt, move(color)};
 }

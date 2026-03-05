@@ -3,6 +3,14 @@
 using namespace std;
 using lli = long long;
 using graph = vector<basic_string<int>>;
+using fnum = lli;
+
+template<typename T>
+istream &operator>>(istream &in, vector<T> &xs) {
+	for (T &x: xs)
+		in >> x;
+	return in;
+}
 
 template<typename T>
 ostream &operator<<(ostream &out, const vector<T> &xs) {

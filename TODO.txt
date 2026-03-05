@@ -6,8 +6,6 @@ data structures
 -> splay tree
 
 geometry
--> basic
--> convex hull
 -> point in polygon
 -> shoelace
 
@@ -15,3 +13,4 @@ graphs
 -> 2sat
 -> flow
 -> hungarian
+-> spfa
