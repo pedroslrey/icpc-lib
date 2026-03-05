@@ -9,8 +9,9 @@ convex_hull
 Graphs 2
 kuhn
 kosaraju
-Math 1
+Math 2
 modint
+sieve
 Miscellaneous 2
 library_checker_hash
 template

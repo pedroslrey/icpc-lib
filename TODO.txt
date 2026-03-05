@@ -11,6 +11,6 @@ geometry
 
 graphs
 -> 2sat
--> flow
+-> flow (edmonds-karp, dinic)
 -> hungarian
 -> spfa

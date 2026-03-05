@@ -1,4 +1,4 @@
-\begin{lstlisting}[language=C++,title={Hash: \texttt{7ACC7}}]
+\begin{lstlisting}[language=C++,title={Hash: \texttt{3F74F}}]
 (*\hash{ED9A7}*)pair<int, vector<int>> kosaraju(const graph &G) {
 (*\hash{39CC0}*)	int n = G.size();
 (*\hash{06CB5}*)	graph G1(n);
@@ -21,10 +21,9 @@
 (*\hash{65339}*)		for (int v: G1[u]) if (color[v] == -1)
 (*\hash{B5E4A}*)			dfs_color(v, c);
 (*\hash{2145C}*)	};
-(*\hash{B3A4C}*)	reverse(order.begin(), order.end());
 (*\hash{AC965}*)	int cnt = 0;
-(*\hash{0EDC1}*)	for (int u: order) if (color[u] == -1)
-(*\hash{4780E}*)		dfs_color(u, cnt++);
-(*\hash{5666A}*)	return {cnt, color};
+(*\hash{2E276}*)	for (auto it = order.rbegin(); it != order.rend(); ++it) if (color[*it] == -1)
+(*\hash{64E60}*)		dfs_color(*it, cnt++);
+(*\hash{5714D}*)	return {cnt, move(color)};
 (*\hash{CBB18}*)}
 \end{lstlisting}
