@@ -1,4 +1,4 @@
-\begin{lstlisting}[language=C++,title={Hash: \texttt{D9ACB}}]
+\begin{lstlisting}[language=C++,title={Hash: \texttt{641D9}}]
 (*\hash{57422}*)vector<point> convex_hull(vector<point> P) {
 (*\hash{96375}*)	sort(P.begin(), P.end(), [&](point &p, point &q) { 
 (*\hash{D586C}*)		return p.x != q.x ? p.x < q.x : p.y < q.y;
@@ -15,8 +15,8 @@
 (*\hash{AA015}*)		return st;
 (*\hash{2145C}*)	};
 (*\hash{1031C}*)	auto uh = hull(1), lh = hull(-1);
-(*\hash{3934A}*)	for (int i = lh.size() - 2; i >= 1; --i)
-(*\hash{5A6AC}*)		uh.push_back(lh[i]);
-(*\hash{BAA13}*)	return uh;
+(*\hash{FDE44}*)	for (int i = uh.size() - 2; i >= 1; --i)
+(*\hash{3E086}*)		lh.push_back(uh[i]);
+(*\hash{C4982}*)	return lh;
 (*\hash{CBB18}*)}
 \end{lstlisting}

@@ -1,11 +1,13 @@
 5
-Data-structures 3
+Data-structures 4
 seg_tree_division
 seg_tree_sparse
 seg_tree_persistent
-Geometry 2
+sparse_table
+Geometry 3
 point
 convex_hull
+point_in_polygon
 Graphs 2
 kuhn
 kosaraju

@@ -16,8 +16,8 @@ vector<point> convex_hull(vector<point> P) {
 	};
 
 	auto uh = hull(1), lh = hull(-1);
-	for (int i = lh.size() - 2; i >= 1; --i)
-		uh.push_back(lh[i]);
+	for (int i = uh.size() - 2; i >= 1; --i)
+		lh.push_back(uh[i]);
 
-	return uh;
+	return lh;
 }

@@ -1,16 +1,17 @@
 math
 data structures
--> neg index set
+-> neg index set (too easy?)
 -> treap
 -> leftist heap (?)
 -> splay tree
+-> sparse table
 
 geometry
--> point in polygon
 -> shoelace
 
 graphs
 -> 2sat
+-> lca
 -> flow (edmonds-karp, dinic)
 -> hungarian
 -> spfa

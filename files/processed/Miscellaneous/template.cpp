@@ -1,9 +1,9 @@
-\begin{lstlisting}[language=C++,title={Hash: \texttt{46E86}}]
+\begin{lstlisting}[language=C++,title={Hash: \texttt{914DA}}]
 (*\hash{2B74F}*)#include <bits/stdc++.h>
 (*\hash{CA417}*)using namespace std;
 (*\hash{992EB}*)using lli = long long;
 (*\hash{23858}*)using graph = vector<basic_string<int>>;
-(*\hash{2BB7C}*)using fnum = lli;
+(*\hash{D5D8E}*)using fnum = double;
 (*\hash{67A10}*)template<typename T>
 (*\hash{E0218}*)istream &operator>>(istream &in, vector<T> &xs) {
 (*\hash{90D52}*)	for (T &x: xs)

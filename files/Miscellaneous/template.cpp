@@ -3,7 +3,7 @@
 using namespace std;
 using lli = long long;
 using graph = vector<basic_string<int>>;
-using fnum = lli;
+using fnum = double;
 
 template<typename T>
 istream &operator>>(istream &in, vector<T> &xs) {
