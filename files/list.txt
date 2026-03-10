@@ -8,9 +8,11 @@ Geometry 3
 point
 convex_hull
 point_in_polygon
-Graphs 2
+Graphs 4
 kuhn
 kosaraju
+lca
+lca2
 Math 2
 modint
 sieve

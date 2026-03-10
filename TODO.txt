@@ -4,7 +4,6 @@ data structures
 -> treap
 -> leftist heap (?)
 -> splay tree
--> sparse table
 
 geometry
 -> shoelace
@@ -15,3 +14,4 @@ graphs
 -> flow (edmonds-karp, dinic)
 -> hungarian
 -> spfa
+-> HLD

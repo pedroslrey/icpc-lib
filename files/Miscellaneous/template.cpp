@@ -3,6 +3,8 @@
 using namespace std;
 using lli = long long;
 using graph = vector<basic_string<int>>;
+template<typename T>
+using wgraph = vector<basic_string<pair<int, T>>>;
 using fnum = double;
 
 template<typename T>

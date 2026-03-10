@@ -1,8 +1,10 @@
-\begin{lstlisting}[language=C++,title={Hash: \texttt{914DA}}]
+\begin{lstlisting}[language=C++,title={Hash: \texttt{3CC40}}]
 (67*\hash{2B74F}*67)#include <bits/stdc++.h>
 (67*\hash{CA417}*67)using namespace std;
 (67*\hash{992EB}*67)using lli = long long;
 (67*\hash{23858}*67)using graph = vector<basic_string<int>>;
+(67*\hash{67A10}*67)template<typename T>
+(67*\hash{24177}*67)using wgraph = vector<basic_string<pair<int, T>>>;
 (67*\hash{D5D8E}*67)using fnum = double;
 (67*\hash{67A10}*67)template<typename T>
 (67*\hash{E0218}*67)istream &operator>>(istream &in, vector<T> &xs) {
