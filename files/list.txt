@@ -1,21 +1,25 @@
-5
+6
 Data-structures 4
 seg_tree_division
 seg_tree_sparse
 seg_tree_persistent
 sparse_table
+Essentials 2
+library_checker_hash
+template
 Geometry 3
 point
 convex_hull
 point_in_polygon
-Graphs 4
+Graphs 5
 kuhn
 kosaraju
 lca
 lca2
-Math 2
+simple_lca
+Math 3
 modint
 sieve
-Miscellaneous 2
-library_checker_hash
-template
+bignum
+Misc 1
+CHT

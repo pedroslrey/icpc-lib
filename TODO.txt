@@ -1,17 +1,24 @@
 math
+-> big number (half done)
 data structures
 -> neg index set (too easy?)
 -> treap
 -> leftist heap (?)
--> splay tree
+-> splay tree (?)
 
 geometry
 -> shoelace
 
 graphs
 -> 2sat
--> lca
 -> flow (edmonds-karp, dinic)
 -> hungarian
 -> spfa
 -> HLD
+
+extras
+-> CHT
+-> ordered set
+-> good hash function
+
+strings
